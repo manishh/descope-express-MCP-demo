@@ -1,0 +1,13 @@
+{
+  "client_id": "https://manishh.github.io/descope-express-MCP-demo/cimd/flag-desk-client.json",
+  "client_name": "Flag Desk Demo Client",
+  "client_uri": "https://github.com/manishh/descope-express-MCP-demo",
+  "redirect_uris": [
+    "http://localhost:6274/oauth/callback",
+    "http://localhost:6274/oauth/callback/debug"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile flags:read flags:write"
+}
