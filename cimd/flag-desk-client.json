@@ -4,10 +4,12 @@
   "client_uri": "https://github.com/manishh/descope-express-MCP-demo",
   "redirect_uris": [
     "http://localhost:6274/oauth/callback",
-    "http://localhost:6274/oauth/callback/debug"
+    "http://localhost:6274/oauth/callback/debug",
+    "http://127.0.0.1:6274/oauth/callback",
+    "http://127.0.0.1:6274/oauth/callback/debug"    
   ],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
   "token_endpoint_auth_method": "none",
-  "scope": "openid profile flags:read flags:write"
+  "scope": "flags:read flags:write"
 }
