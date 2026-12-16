@@ -1,2 +1,165 @@
+# ----------------------------------------------------------------------------
+# Dependencies
+# ----------------------------------------------------------------------------
 node_modules/
+jspm_packages/
+bower_components/
+
+# Package manager debug logs and caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sutils
+!.yarn/versions
+.pnp.*
+.pnpm-store/
+
+# ----------------------------------------------------------------------------
+# Environment variables and secrets
+# ----------------------------------------------------------------------------
 .env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+.secrets/
+config/local.*
+
+# ----------------------------------------------------------------------------
+# Logs
+# ----------------------------------------------------------------------------
+logs/
+*.log
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# ----------------------------------------------------------------------------
+# Runtime data
+# ----------------------------------------------------------------------------
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ----------------------------------------------------------------------------
+# Build output
+# ----------------------------------------------------------------------------
+dist/
+build/
+out/
+.output/
+*.tsbuildinfo
+
+# ----------------------------------------------------------------------------
+# Testing and coverage
+# ----------------------------------------------------------------------------
+coverage/
+.nyc_output/
+lib-cov/
+*.lcov
+.jest-cache/
+junit.xml
+test-results/
+playwright-report/
+.vitest/
+
+# ----------------------------------------------------------------------------
+# Caches
+# ----------------------------------------------------------------------------
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.rpt2_cache/
+.rts2_cache_*/
+.node_repl_history
+.turbo/
+.temp/
+.tmp/
+tmp/
+
+# ----------------------------------------------------------------------------
+# Uploads and local data (adjust to your app)
+# ----------------------------------------------------------------------------
+uploads/
+*.sqlite
+*.sqlite3
+*.db
+data/local/
+
+# ----------------------------------------------------------------------------
+# VS Code
+# ----------------------------------------------------------------------------
+# Ignore personal settings, but keep shared team config
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.code-workspace
+.history/
+*.vsix
+
+# ----------------------------------------------------------------------------
+# Claude Code
+# ----------------------------------------------------------------------------
+# Personal, machine-specific settings and local memory files
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/local/
+
+# Worktrees created for parallel sessions
+.claude/worktrees/
+
+# Shared (committed) by default, so NOT ignored:
+#   CLAUDE.md
+#   .claude/settings.json
+#   .claude/commands/
+#   .claude/agents/
+#   .mcp.json   (remove from VCS and ignore it if it contains secrets)
+
+# ----------------------------------------------------------------------------
+# Other editors and IDEs
+# ----------------------------------------------------------------------------
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ----------------------------------------------------------------------------
+# OS files
+# ----------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ----------------------------------------------------------------------------
+# Misc
+# ----------------------------------------------------------------------------
+*.tgz
+*.zip
+.vercel
+.netlify
+.serverless/
+.dynamodb/
+.firebase/

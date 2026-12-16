@@ -13,3 +13,4 @@
   "token_endpoint_auth_method": "none",
   "scope": "flags:read flags:write"
 }
+

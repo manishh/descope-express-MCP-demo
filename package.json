@@ -1,0 +1,27 @@
+{
+  "name": "flag-desk",
+  "version": "1.0.0",
+  "description": "Minimal MCP server protected with Descope (Express SDK)",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@descope/mcp-express": "^2.1.0",
+    "dotenv": "^18.0.10",
+    "express": "5.3.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  }
+}
